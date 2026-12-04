@@ -1,0 +1,27 @@
+name: Server compatibility report
+description: Tell us how the plugin works with your media server
+labels: [compatibility]
+body:
+  - type: input
+    id: server
+    attributes:
+      label: Media server
+      placeholder: Jellyfin 10.11 with the DLNA plugin
+    validations:
+      required: true
+  - type: checkboxes
+    id: works
+    attributes:
+      label: What works
+      options:
+        - label: Found automatically (setting left empty)
+        - label: Browsing folders
+        - label: Folders with more than 200 files list completely
+        - label: Search
+        - label: Subtitles (CC mark, and their text imports)
+        - label: Importing a recording
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Anything odd, and what the plugin showed.

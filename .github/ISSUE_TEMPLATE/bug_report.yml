@@ -1,0 +1,36 @@
+name: Bug report
+description: Something does not work with a media server
+labels: [bug]
+body:
+  - type: input
+    id: server
+    attributes:
+      label: Media server
+      description: Product and version, or NAS model and firmware.
+      placeholder: MiniDLNA 1.3.3 on a Raspberry Pi
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Computer
+      description: Operating system, and the plugin's version (Sources › Plugins… › Installed).
+      placeholder: Windows 11, plugin 1.0.0
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Plugin log (optional)
+      description: >
+        From %LOCALAPPDATA%\Orbuzo\logs\source-types\ (Windows) or
+        ~/Library/Caches/Orbuzo/logs/source-types/ (Mac). Please read it first and remove anything
+        you do not want to share.
+      render: text

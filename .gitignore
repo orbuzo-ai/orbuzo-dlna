@@ -1,0 +1,10 @@
+# Build output
+/build/
+/dist/
+/source-type
+/source-type.exe
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
